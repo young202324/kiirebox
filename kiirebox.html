@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIIREBOX – Fast Evening Delivery</title>
+  <style>
+    :root { --brand: #d40000; --bg:#ffffff; --text:#222; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; color: var(--text); background: var(--bg); }
+    header { background: var(--brand); color:#fff; text-align:center; padding:28px 16px; }
+    .logo-wrap { display:flex; align-items:center; justify-content:center; gap:14px; }
+    h1 { margin:8px 0 0; font-size: clamp(20px, 3.5vw, 36px); }
+    .container { width:min(1000px, 92%); margin: 0 auto; padding: 28px 0 40px; }
+    h2 { color: var(--brand); border-bottom: 2px solid var(--brand); padding-bottom:6px; margin-top: 26px; }
+    p { line-height: 1.55; }
+    table { width:100%; border-collapse: collapse; margin-top:10px; }
+    th, td { border:1px solid #e3e3e3; padding:12px 10px; text-align:center; }
+    th { background:#f7f7f7; font-weight:600; }
+    .actions { margin-top:18px; }
+    .btn { display:inline-block; padding:12px 16px; border-radius:8px; text-decoration:none; font-weight:600; }
+    .btn-wa { background:#25D366; color:#fff; }
+    footer { background:#f7f7f7; text-align:center; padding:16px; font-size:14px; }
+    .grid { display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-wrap">
+    <!-- Simple inline SVG logo so the file works without external images -->
+    <svg width="60" height="60" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <rect x="2" y="14" width="60" height="30" rx="6" stroke="white" stroke-width="3"/>
+      <circle cx="18" cy="48" r="5" fill="white"/>
+      <circle cx="48" cy="48" r="5" fill="white"/>
+      <path d="M60 28 L60 36 L56 36 L50 28 Z" fill="white"/>
+      <path d="M8 24 H46" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <h1>KIIREBOX – Fast Evening Delivery</h1>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <h2>About Us</h2>
+    <p>We are a couple providing fast and careful same‑day delivery across Estonia. Orders are taken after 6 PM — delivery the same evening. Fragile, bulky, or regular packages — we handle them all with care.</p>
+  </section>
+
+  <section>
+    <h2>Price List</h2>
+    <div class="grid">
+      <table>
+        <tr><th>Distance (one way)</th><th>Price (€)</th></tr>
+        <tr><td>Up to 10 km</td><td>9 €</td></tr>
+        <tr><td>10–30 km</td><td>15 €</td></tr>
+        <tr><td>30–60 km</td><td>25 €</td></tr>
+        <tr><td>60–100 km</td><td>35–45 €</td></tr>
+        <tr><td>100–150 km</td><td>55–60 €</td></tr>
+      </table>
+      <div>
+        <h3 style="margin-top:0">Extras</h3>
+        <ul>
+          <li>Fragile package: +5–10 €</li>
+          <li>Urgent delivery (1–2h): +5–15 €</li>
+          <li>Evenings or weekends: +5 €</li>
+        </ul>
+        <p style="opacity:.8">Payment by cash or bank transfer. Currently operating unofficially.</p>
+        <div class="actions">
+          <a class="btn btn-wa" href="https://wa.me/37200000000" target="_blank" rel="noopener">Contact on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contacts</h2>
+    <p>📍 Based in Tallinn<br>
+       📞 +372 0000 0000<br>
+       ✉️ kiirebox@example.com</p>
+  </section>
+</main>
+
+<footer>
+  © 2025 KIIREBOX Delivery
+</footer>
+
+</body>
+</html>
